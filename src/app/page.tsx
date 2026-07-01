@@ -1,65 +1,210 @@
-import Image from "next/image";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <main>
+
+      <section className="hero-section">
+        <div className="container">
+          <div className="hero-content">
+            <p className="hero-eyebrow">Malaysia Inbound Travel Curator</p>
+            <h1 className="hero-headline">Discover Transformational Experiences in Malaysia</h1>
+            <p className="hero-subheadline">Curated journeys across health and wellness, education, property discovery, and eco-cultural experiences designed for international travellers seeking more than a holiday.</p>
+            <div className="hero-ctas">
+              <Link href="/experiences" className="btn-primary">Explore Experiences</Link>
+              <a href="https://wa.me/60XXXXXXXXX" className="btn-secondary" target="_blank" rel="noopener noreferrer">Talk to Us on WhatsApp</a>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+
+      <section className="pillars-section">
+        <div className="container">
+          <div className="section-header">
+            <h2>Four Journeys. One Destination.</h2>
+            <p>Every J. Inspired experience is built around one of four transformational pillars.</p>
+          </div>
+          <div className="pillars-grid">
+            <Link href="/experiences?pillar=wellness" className="pillar-card">
+              <div className="pillar-icon">🌿</div>
+              <h3>Heal</h3>
+              <p>Health and Wellness Tourism</p>
+              <span className="pillar-link">Explore Wellness</span>
+            </Link>
+            <Link href="/experiences?pillar=education" className="pillar-card">
+              <div className="pillar-icon">📚</div>
+              <h3>Learn</h3>
+              <p>Education and Experiential Learning</p>
+              <span className="pillar-link">Explore Education</span>
+            </Link>
+            <Link href="/experiences?pillar=property" className="pillar-card">
+              <div className="pillar-icon">🏡</div>
+              <h3>Live</h3>
+              <p>Property and Lifestyle Discovery</p>
+              <span className="pillar-link">Explore Property</span>
+            </Link>
+            <Link href="/experiences?pillar=eco" className="pillar-card">
+              <div className="pillar-icon">🌴</div>
+              <h3>Experience</h3>
+              <p>Eco and Cultural Tourism</p>
+              <span className="pillar-link">Explore Culture</span>
+            </Link>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <section className="featured-section">
+        <div className="container">
+          <div className="section-header">
+            <h2>Featured Experiences</h2>
+            <p>Hand-curated journeys for discerning international travellers.</p>
+          </div>
+          <div className="experiences-grid">
+            <div className="experience-card">
+              <div className="experience-badge badge-wellness">Wellness</div>
+              <div className="experience-body">
+                <h3>Langkawi Wellness Retreat</h3>
+                <p className="experience-location">Langkawi, Kedah</p>
+                <p className="experience-desc">A transformational 7-day wellness journey combining traditional healing, spa therapies, and mindful island living.</p>
+                <div className="experience-footer">
+                  <span className="experience-duration">7 Days / 6 Nights</span>
+                  <Link href="/experiences/W001-langkawi-wellness-retreat" className="experience-cta">Learn More</Link>
+                </div>
+              </div>
+            </div>
+            <div className="experience-card">
+              <div className="experience-badge badge-wellness">Health</div>
+              <div className="experience-body">
+                <h3>Penang Health Screening Journey</h3>
+                <p className="experience-location">Penang</p>
+                <p className="experience-desc">Comprehensive executive health screening combined with world-class medical facilities and cultural exploration.</p>
+                <div className="experience-footer">
+                  <span className="experience-duration">4 Days / 3 Nights</span>
+                  <Link href="/experiences/W002-penang-health-screening" className="experience-cta">Learn More</Link>
+                </div>
+              </div>
+            </div>
+            <div className="experience-card">
+              <div className="experience-badge badge-education">Education</div>
+              <div className="experience-body">
+                <h3>KL University Discovery Tour</h3>
+                <p className="experience-location">Kuala Lumpur</p>
+                <p className="experience-desc">Guided campus visits, academic consultations, and student life immersion across top universities.</p>
+                <div className="experience-footer">
+                  <span className="experience-duration">5 Days / 4 Nights</span>
+                  <Link href="/experiences/E001-kl-university-discovery" className="experience-cta">Learn More</Link>
+                </div>
+              </div>
+            </div>
+            <div className="experience-card">
+              <div className="experience-badge badge-property">Property</div>
+              <div className="experience-body">
+                <h3>KL Property Discovery Tour</h3>
+                <p className="experience-location">Kuala Lumpur</p>
+                <p className="experience-desc">A curated property investment tour with developer briefings, site visits, and lifestyle integration consultations.</p>
+                <div className="experience-footer">
+                  <span className="experience-duration">4 Days / 3 Nights</span>
+                  <Link href="/experiences/P001-kl-property-discovery" className="experience-cta">Learn More</Link>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="section-cta">
+            <Link href="/experiences" className="btn-primary">View All Experiences</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="destinations-section">
+        <div className="container">
+          <div className="section-header">
+            <h2>Explore Malaysia</h2>
+            <p>From island retreats to highland escapes, Malaysia awaits.</p>
+          </div>
+          <div className="destinations-grid">
+            <Link href="/destinations/kuala-lumpur" className="destination-card">
+              <h3>Kuala Lumpur</h3>
+              <p>Urban culture, education and property</p>
+              <span>Explore</span>
+            </Link>
+            <Link href="/destinations/penang" className="destination-card">
+              <h3>Penang</h3>
+              <p>Heritage, wellness and world-class healthcare</p>
+              <span>Explore</span>
+            </Link>
+            <Link href="/destinations/langkawi" className="destination-card">
+              <h3>Langkawi</h3>
+              <p>Island retreats and nature immersion</p>
+              <span>Explore</span>
+            </Link>
+            <Link href="/destinations/sabah" className="destination-card">
+              <h3>Sabah</h3>
+              <p>Adventure, biodiversity and eco-tourism</p>
+              <span>Explore</span>
+            </Link>
+            <Link href="/destinations/sarawak" className="destination-card">
+              <h3>Sarawak</h3>
+              <p>Indigenous culture and rainforest exploration</p>
+              <span>Explore</span>
+            </Link>
+            <Link href="/destinations/cameron-highlands" className="destination-card">
+              <h3>Cameron Highlands</h3>
+              <p>Cool highlands, tea estates and nature</p>
+              <span>Explore</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="how-it-works-section">
+        <div className="container">
+          <div className="section-header">
+            <h2>How J. Inspired Works</h2>
+            <p>Your transformational journey begins with a conversation.</p>
+          </div>
+          <div className="steps-grid">
+            <div className="step-card">
+              <div className="step-number">01</div>
+              <h3>Tell Us Your Goals</h3>
+              <p>Share what kind of experience you are looking for. We listen first.</p>
+            </div>
+            <div className="step-card">
+              <div className="step-number">02</div>
+              <h3>We Curate Your Journey</h3>
+              <p>Our team handpicks the right partners, experiences, and itinerary to match your goals, budget, and timeline.</p>
+            </div>
+            <div className="step-card">
+              <div className="step-number">03</div>
+              <h3>Travel with Confidence</h3>
+              <p>Arrive knowing every detail is arranged. We support you before, during, and after your Malaysia experience.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="cta-strip">
+        <div className="container">
+          <div className="cta-strip-content">
+            <h2>Ready to Begin Your Journey?</h2>
+            <p>Speak with our team today. No obligation. Just a conversation about what Malaysia can offer you.</p>
+            <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <section className="partner-strip">
+        <div className="container">
+          <div className="section-header">
+            <h2>Are You a Malaysian Tourism Partner?</h2>
+            <p>Join the J. Inspired partner network and reach international travellers seeking Malaysian experiences.</p>
+          </div>
+          <div className="partner-strip-ctas">
+            <Link href="/partners/join" className="btn-primary">Apply to Partner With Us</Link>
+            <Link href="/partners" className="btn-outline">Learn About the Programme</Link>
+          </div>
+        </div>
+      </section>
+
+    </main>
   );
 }
