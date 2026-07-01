@@ -33,7 +33,7 @@ export default function Footer() {
           <div>
             <div style={{ fontFamily: "Georgia, serif", fontSize: "1.5rem", fontWeight: 700, color: "white", marginBottom: "1rem" }}>J. Inspired</div>
             <p style={{ fontSize: "0.9rem", color: "rgba(255,255,255,0.65)", marginBottom: "1.5rem" }}>Curating Transformational Travel Experiences across Malaysia.</p>
-            <a href="https://wa.me/60XXXXXXXXX" style={{ background: "#25D366", color: "white", padding: "0.5rem 1rem", borderRadius: "4px", textDecoration: "none" }}>WhatsApp Us</a>
+            <a href="https://wa.me/60123700348" style={{ background: "#25D366", color: "white", padding: "0.5rem 1rem", borderRadius: "4px", textDecoration: "none" }}>WhatsApp Us</a>
           </div>
           <div>
             <h4 style={{ color: "white", fontSize: "0.875rem", textTransform: "uppercase", marginBottom: "1rem" }}>Experiences</h4>

@@ -140,7 +140,7 @@ export default function About() {
             <h2>Ready to Plan Your Malaysia Journey?</h2>
             <p>Tell us what you are looking for and we will curate the right experience for you.</p>
             <div className="cta-strip-buttons">
-              <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
+              <a href="https://wa.me/60123700348" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
               <Link href="/contact" className="btn-outline-white">Send Us an Enquiry</Link>
             </div>
           </div>

@@ -108,7 +108,7 @@ export default function Experiences() {
                   </div>
                   <div className="exp-page-actions">
                     <Link href={"/experiences/" + exp.slug} className="btn-primary">View Full Details</Link>
-                    <a href="https://wa.me/60XXXXXXXXX" className="exp-whatsapp-link" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
+                    <a href="https://wa.me/60123700348" className="exp-whatsapp-link" target="_blank" rel="noopener noreferrer">Enquire on WhatsApp</a>
                   </div>
                 </div>
               </div>
@@ -120,7 +120,7 @@ export default function Experiences() {
               <h2>Looking for Something Specific?</h2>
               <p>We curate custom journeys beyond our standard catalogue. Tell us your goals and we will design an experience built around you.</p>
               <div className="custom-cta-actions">
-                <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
+                <a href="https://wa.me/60123700348" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
                 <Link href="/contact" className="btn-outline">Send an Enquiry</Link>
               </div>
             </div>

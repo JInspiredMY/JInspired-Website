@@ -153,7 +153,7 @@ export default function Partners() {
             <p>Join the J. Inspired partner network and start receiving curated referrals from international travellers.</p>
             <div className="cta-strip-buttons">
               <Link href="/partners/join" className="btn-whatsapp">Apply Now — It is Free</Link>
-              <a href="https://wa.me/60XXXXXXXXX" className="btn-outline-white" target="_blank" rel="noopener noreferrer">Ask Us a Question</a>
+              <a href="https://wa.me/60123700348" className="btn-outline-white" target="_blank" rel="noopener noreferrer">Ask Us a Question</a>
             </div>
           </div>
         </div>

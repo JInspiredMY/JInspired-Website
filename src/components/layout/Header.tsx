@@ -12,7 +12,7 @@ const navLinks = [
 
 export default function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const waUrl = "https://wa.me/60XXXXXXXXX?text=Hi%20J.%20Inspired";
+  const waUrl = "https://wa.me/60123700348?text=Hi%20J.%20Inspired";
   return (
     <nav style={{ background: "white", borderBottom: "1px solid rgba(0,0,0,0.08)", position: "sticky", top: 0, zIndex: 100 }}>
       <div style={{ maxWidth: "1200px", margin: "0 auto", padding: "0 1.5rem", height: "72px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>

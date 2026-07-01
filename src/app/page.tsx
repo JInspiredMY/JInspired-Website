@@ -12,7 +12,7 @@ export default function Home() {
             <p className="hero-subheadline">Curated journeys across health and wellness, education, property discovery, and eco-cultural experiences designed for international travellers seeking more than a holiday.</p>
             <div className="hero-ctas">
               <Link href="/experiences" className="btn-primary">Explore Experiences</Link>
-              <a href="https://wa.me/60XXXXXXXXX" className="btn-secondary" target="_blank" rel="noopener noreferrer">Talk to Us on WhatsApp</a>
+              <a href="https://wa.me/60123700348" className="btn-secondary" target="_blank" rel="noopener noreferrer">Talk to Us on WhatsApp</a>
             </div>
           </div>
         </div>
@@ -187,7 +187,7 @@ export default function Home() {
           <div className="cta-strip-content">
             <h2>Ready to Begin Your Journey?</h2>
             <p>Speak with our team today. No obligation. Just a conversation about what Malaysia can offer you.</p>
-            <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
+            <a href="https://wa.me/60123700348" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
           </div>
         </div>
       </section>

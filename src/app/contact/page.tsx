@@ -89,7 +89,7 @@ export default function Contact() {
               <div className="contact-info-box">
                 <h3>Prefer to Talk Directly?</h3>
                 <p>Our team is available on WhatsApp for faster responses. Most enquiries are answered within a few hours during business hours.</p>
-                <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp contact-wa-btn" target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
+                <a href="https://wa.me/60123700348" className="btn-whatsapp contact-wa-btn" target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
               </div>
 
               <div className="contact-info-box">

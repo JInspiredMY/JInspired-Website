@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 export default function WhatsAppButton() {
-    const whatsappNumber = "60XXXXXXXXX"; // Replace with your number
+    const whatsappNumber = "60123700348"; // Replace with your number
     const message = "Hi J. Inspired, I'm interested in learning more about your experiences.";
     const encodedMessage = encodeURIComponent(message);
     const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;

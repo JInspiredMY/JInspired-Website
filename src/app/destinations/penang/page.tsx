@@ -73,7 +73,7 @@ export default function DestinationPage() {
               <div className="contact-info-box">
                 <h3>Plan Your Penang Journey</h3>
                 <p>Tell us what you are looking for and we will curate the right experience for your visit to Penang.</p>
-                <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp contact-wa-btn" target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
+                <a href="https://wa.me/60123700348" className="btn-whatsapp contact-wa-btn" target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
               </div>
 
               <div className="contact-info-box">

@@ -103,7 +103,7 @@ export default function Destinations() {
             <h2>Not Sure Where to Start?</h2>
             <p>Tell us your interests and our team will recommend the right Malaysian destination for your journey.</p>
             <div className="cta-strip-buttons">
-              <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
+              <a href="https://wa.me/60123700348" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
               <Link href="/contact" className="btn-outline-white">Send an Enquiry</Link>
             </div>
           </div>

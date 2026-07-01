@@ -108,7 +108,7 @@ export default function ExperiencePage() {
                 <h3>Enquire About This Experience</h3>
                 <p className="exp-price-note">Pricing available on enquiry</p>
                 <p>Contact us to receive full pricing, availability, and a customised proposal for your group.</p>
-                <a href="https://wa.me/60XXXXXXXXX?text=Hi%20J.%20Inspired!%20I%20am%20interested%20in%20the%20Penang%20Health%20Screening%20Journey%20experience." className="btn-whatsapp exp-enquiry-wa" target="_blank" rel="noopener noreferrer">💬 Enquire on WhatsApp</a>
+                <a href="https://wa.me/60123700348?text=Hi%20J.%20Inspired!%20I%20am%20interested%20in%20the%20Penang%20Health%20Screening%20Journey%20experience." className="btn-whatsapp exp-enquiry-wa" target="_blank" rel="noopener noreferrer">💬 Enquire on WhatsApp</a>
                 <Link href="/contact" className="btn-outline exp-enquiry-form">Send an Enquiry Form</Link>
               </div>
 
@@ -165,7 +165,7 @@ export default function ExperiencePage() {
             <h2>Ready to Book This Experience?</h2>
             <p>Contact our team for pricing, availability, and a personalised proposal.</p>
             <div className="cta-strip-buttons">
-              <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
+              <a href="https://wa.me/60123700348" className="btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat with Us on WhatsApp</a>
               <Link href="/experiences" className="btn-outline-white">View All Experiences</Link>
             </div>
           </div>

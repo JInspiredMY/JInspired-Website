@@ -133,7 +133,7 @@ export default function PartnerJoin() {
               <div className="contact-info-box">
                 <h3>Have Questions First?</h3>
                 <p>Prefer to speak with us before applying? Reach us directly on WhatsApp and we will answer any questions about the partner programme.</p>
-                <a href="https://wa.me/60XXXXXXXXX" className="btn-whatsapp contact-wa-btn" target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
+                <a href="https://wa.me/60123700348" className="btn-whatsapp contact-wa-btn" target="_blank" rel="noopener noreferrer">💬 Chat on WhatsApp</a>
               </div>
 
               <div className="contact-info-box">
