@@ -10,7 +10,7 @@ Phase 1 (non-AI) consumer platform for J. Inspired — Malaysia inbound transfor
 Stack: Next.js 16.2.9 · TypeScript · Tailwind CSS v4 · Vercel · Formspree
 
 ## Local development
-git clone https://github.com/JInspiredMY/JInspired-Website.git
-cd JInspired-Website
-npm install
-npm run dev
+    git clone https://github.com/JInspiredMY/JInspired-Website.git
+    cd JInspired-Website
+    npm install
+    npm run dev
