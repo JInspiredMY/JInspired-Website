@@ -22,8 +22,8 @@ const experiences = [
     badge: "badge-wellness",
     duration: "4 Days / 3 Nights",
     groupSize: "1 to 4 Persons",
-    desc: "Comprehensive executive health screening at internationally accredited Penang hospitals, combined with heritage exploration and culinary discovery.",
-    highlights: ["Full executive health screening", "Specialist medical consultations", "Georgetown heritage tour", "Penang culinary experiences"],
+    desc: "Executive health screening arranged with a licensed partner hospital in Penang, combined with heritage exploration and culinary discovery.",
+    highlights: ["Executive health screening with a licensed partner hospital", "Screening day transfers and coordination", "Georgetown heritage tour", "Penang culinary experiences"],
   },
   {
     id: "E001",
@@ -56,7 +56,8 @@ const pillars = [
   { label: "Health and Wellness", value: "wellness" },
   { label: "Education", value: "education" },
   { label: "Property", value: "property" },
-  { label: "Eco and Culture", value: "eco" },
+  { label: "Nature and Adventure", value: "nature" },
+  { label: "Culture and Heritage", value: "culture" },
 ];
 
 export default function Experiences() {
@@ -67,7 +68,7 @@ export default function Experiences() {
         <div className="container">
           <p className="hero-eyebrow">Curated Journeys</p>
           <h1 className="page-hero-headline">Transformational Experiences in Malaysia</h1>
-          <p className="page-hero-sub">Every J. Inspired experience is personally curated across four pillars — health and wellness, education, property discovery, and eco-cultural tourism.</p>
+          <p className="page-hero-sub">Every J. Inspired experience is personally curated across five pillars — health and wellness, education, property and lifestyle, nature and adventure, and culture and heritage.</p>
         </div>
       </section>
 

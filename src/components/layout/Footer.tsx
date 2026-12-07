@@ -1,11 +1,11 @@
 import Link from "next/link";
 
 const experiences = [
-  { label: "Health and Wellness", href: "/experiences/wellness" },
-  { label: "Education and Learning", href: "/experiences/education" },
-  { label: "Property Discovery", href: "/experiences/property" },
-  { label: "Eco and Cultural", href: "/experiences/ecotourism" },
-  { label: "Group and Corporate", href: "/experiences/group-travel" },
+  { label: "Health & Wellness", href: "/experiences?pillar=wellness" },
+  { label: "Education & Experiential Learning", href: "/experiences?pillar=education" },
+  { label: "Property & Lifestyle", href: "/experiences?pillar=property" },
+  { label: "Nature & Adventure", href: "/experiences?pillar=nature" },
+  { label: "Culture & Heritage", href: "/experiences?pillar=culture" },
 ];
 
 const destinations = [
@@ -18,9 +18,7 @@ const destinations = [
 
 const company = [
   { label: "About Us", href: "/about" },
-  { label: "Marketplace", href: "/marketplace" },
   { label: "Become a Partner", href: "/partners" },
-  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
 

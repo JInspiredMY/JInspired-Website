@@ -25,19 +25,18 @@ export default function ExperiencePage() {
 
               <div className="exp-detail-box">
                 <h2>About This Experience</h2>
-                <p>Penang is consistently ranked among Asia top medical tourism destinations. This executive health screening journey combines comprehensive medical assessment at an internationally accredited Penang hospital with a curated heritage and culinary experience in one of the world most vibrant UNESCO cities.</p>
+                <p>This journey pairs an executive health screening at a licensed partner hospital in Penang with a curated heritage and culinary experience in Georgetown, a UNESCO World Heritage city. J. Inspired arranges your travel, accommodation, transfers and itinerary. All screening, consultations and medical advice are provided by the partner hospital and its doctors, who set the clinical scope.</p>
               </div>
 
               <div className="exp-detail-box">
                 <h2>Experience Highlights</h2>
                 <ul className="exp-detail-highlights">
-                  <li>Full executive health screening at accredited hospital</li>
-                  <li>Specialist medical consultations included</li>
-                  <li>Results review with English-speaking doctor</li>
+                  <li>Executive health screening arranged with a licensed partner hospital</li>
+                  <li>Screening, consultation and results review delivered by the hospital</li>
                   <li>Georgetown UNESCO heritage walking tour</li>
                   <li>Penang culinary discovery experience</li>
                   <li>Accommodation in Georgetown heritage hotel</li>
-                  <li>All airport and medical transfers included</li>
+                  <li>Airport and screening-day transfers included</li>
                 </ul>
               </div>
 
@@ -55,7 +54,7 @@ export default function ExperiencePage() {
                     <div className="itin-day">Day 2</div>
                     <div className="itin-content">
                       <h4>Health Screening Day</h4>
-                      <p>Full-day executive health screening at hospital — blood tests, imaging, cardiac assessment, specialist consultations. Results review in the evening.</p>
+                      <p>Executive health screening at the partner hospital. The hospital confirms the screening package, tests and results review with you before travel. J. Inspired handles transfers and scheduling.</p>
                     </div>
                   </div>
                   <div className="itin-item">
@@ -79,11 +78,9 @@ export default function ExperiencePage() {
                 <div className="exp-detail-box">
                   <h2>What is Included</h2>
                   <ul className="exp-includes-list exp-includes">
-                    <li>Airport and medical transfers</li>
+                    <li>Airport and screening-day transfers</li>
                     <li>3 nights heritage hotel accommodation</li>
-                    <li>Full executive health screening package</li>
-                    <li>Specialist consultation</li>
-                    <li>Results interpretation session</li>
+                    <li>Coordination of your screening appointment with the partner hospital</li>
                     <li>Georgetown heritage tour</li>
                     <li>Penang culinary experience</li>
                   </ul>
@@ -94,10 +91,16 @@ export default function ExperiencePage() {
                     <li>International flights</li>
                     <li>Travel insurance</li>
                     <li>Personal expenses</li>
+                    <li>Hospital screening and consultation fees (quoted by the partner hospital)</li>
                     <li>Additional specialist treatments</li>
                     <li>Medications</li>
                   </ul>
                 </div>
+              </div>
+
+              <div className="exp-detail-box">
+                <h2>Important</h2>
+                <p>J. Inspired is a travel curator, not a healthcare provider. We do not provide medical advice, diagnosis or treatment. Screening scope, results and any follow-up care are the responsibility of the licensed partner hospital. Please speak to your own doctor before travelling for a health screening.</p>
               </div>
 
             </div>

@@ -21,7 +21,7 @@ const partnerCategories = [
   },
   {
     icon: "🌿",
-    title: "Eco and Cultural Tourism",
+    title: "Nature, Adventure, Culture and Heritage",
     desc: "Tour operators, nature guides, cultural experience providers, community-based tourism initiatives, and heritage site operators.",
     examples: ["Licensed tour operators", "Nature and wildlife guides", "Cultural experience providers", "Community tourism groups"],
   },

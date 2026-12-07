@@ -51,28 +51,33 @@ export default function About() {
         <div className="container">
           <div className="section-header">
             <h2>What We Curate</h2>
-            <p>Four distinct journey pillars. One trusted curator.</p>
+            <p>Five distinct journey pillars. One trusted curator.</p>
           </div>
           <div className="about-pillars-grid">
             <div className="about-pillar-item">
               <div className="about-pillar-number">01</div>
-              <h3>Health and Wellness Tourism</h3>
-              <p>Medical wellness retreats, health screening journeys, traditional healing experiences, and spa immersions across Malaysia leading wellness destinations including Langkawi, Penang, and the Cameron Highlands.</p>
+              <h3>Health &amp; Wellness Tourism</h3>
+              <p>Wellness retreats, executive health screening journeys arranged with licensed partner hospitals, traditional healing experiences, and spa immersions across Malaysia leading wellness destinations including Langkawi, Penang, and the Cameron Highlands.</p>
             </div>
             <div className="about-pillar-item">
               <div className="about-pillar-number">02</div>
-              <h3>Education and Experiential Learning</h3>
+              <h3>Education &amp; Experiential Learning Tourism</h3>
               <p>University discovery tours, student campus visits, academic consultations, and education mobility programmes designed for international students and families exploring Malaysia as a study destination.</p>
             </div>
             <div className="about-pillar-item">
               <div className="about-pillar-number">03</div>
-              <h3>Property and Lifestyle Discovery</h3>
+              <h3>Property &amp; Lifestyle Tourism</h3>
               <p>Curated property investment tours, developer briefings, MM2H programme guidance, and lifestyle integration consultations for international investors and lifestyle migrants considering Malaysia.</p>
             </div>
             <div className="about-pillar-item">
               <div className="about-pillar-number">04</div>
-              <h3>Eco and Cultural Tourism</h3>
-              <p>Authentic cultural immersions, community-based tourism experiences, rainforest and biodiversity expeditions, and heritage explorations across Peninsular Malaysia, Sabah, and Sarawak.</p>
+              <h3>Nature &amp; Adventure Tourism</h3>
+              <p>Rainforest and biodiversity expeditions, island and highland nature escapes, and outdoor adventures with licensed operators across Peninsular Malaysia, Sabah, and Sarawak.</p>
+            </div>
+            <div className="about-pillar-item">
+              <div className="about-pillar-number">05</div>
+              <h3>Culture &amp; Heritage Tourism</h3>
+              <p>Authentic cultural immersions, heritage trails, artisan and culinary experiences, and community-based tourism across Malaysia.</p>
             </div>
           </div>
         </div>
@@ -115,19 +120,11 @@ export default function About() {
             <div className="malaysia-stats">
               <div className="stat-item">
                 <div className="stat-number">13</div>
-                <div className="stat-label">States and Federal Territories</div>
+                <div className="stat-label">States</div>
               </div>
               <div className="stat-item">
-                <div className="stat-number">20+</div>
-                <div className="stat-label">Internationally Accredited Hospitals</div>
-              </div>
-              <div className="stat-item">
-                <div className="stat-number">500+</div>
-                <div className="stat-label">Higher Education Institutions</div>
-              </div>
-              <div className="stat-item">
-                <div className="stat-number">Top 10</div>
-                <div className="stat-label">Global Medical Tourism Destination</div>
+                <div className="stat-number">3</div>
+                <div className="stat-label">Federal Territories</div>
               </div>
             </div>
           </div>
