@@ -46,8 +46,9 @@ export default function Contact() {
                     <option value="">Select a journey type</option>
                     <option value="wellness">Health and Wellness Travel</option>
                     <option value="education">Education and University Discovery</option>
-                    <option value="property">Property and Lifestyle Discovery</option>
-                    <option value="eco">Eco and Cultural Tourism</option>
+                    <option value="property">Property and Lifestyle</option>
+                    <option value="nature">Nature and Adventure</option>
+                    <option value="culture">Culture and Heritage</option>
                     <option value="group">Group or Corporate Travel</option>
                     <option value="custom">Custom Experience</option>
                     <option value="partner">Partner With J. Inspired</option>
@@ -108,7 +109,8 @@ export default function Contact() {
                   <Link href="/experiences?pillar=wellness" className="contact-pillar-link">🌿 Health and Wellness</Link>
                   <Link href="/experiences?pillar=education" className="contact-pillar-link">📚 Education Discovery</Link>
                   <Link href="/experiences?pillar=property" className="contact-pillar-link">🏡 Property and Lifestyle</Link>
-                  <Link href="/experiences?pillar=eco" className="contact-pillar-link">🌴 Eco and Cultural</Link>
+                  <Link href="/experiences?pillar=nature" className="contact-pillar-link">🌴 Nature and Adventure</Link>
+                  <Link href="/experiences?pillar=culture" className="contact-pillar-link">🏛️ Culture and Heritage</Link>
                 </div>
               </div>
 

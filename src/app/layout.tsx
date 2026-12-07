@@ -9,8 +9,8 @@ export const metadata: Metadata = {
     default: "J. Inspired | Curating Transformational Travel Experiences in Malaysia",
     template: "%s | J. Inspired"
   },
-  description: "J. Inspired curates transformational travel experiences across Malaysia — health & wellness, education discovery, property exploration, eco tourism and group travel.",
-  keywords: ["Malaysia travel", "wellness travel Malaysia", "medical tourism Malaysia", "education tour Malaysia", "eco tourism Malaysia"],
+  description: "J. Inspired curates transformational travel experiences across Malaysia — health & wellness, education & experiential learning, property & lifestyle, nature & adventure, and culture & heritage.",
+  keywords: ["Malaysia travel", "wellness travel Malaysia", "health screening travel Malaysia", "education tour Malaysia", "nature and adventure Malaysia", "culture and heritage Malaysia"],
   authors: [{ name: "J. Inspired" }],
   creator: "J. Inspired",
   openGraph: {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     url: "https://journeyinspired.travel",
     siteName: "J. Inspired",
     title: "J. Inspired | Curating Transformational Travel Experiences in Malaysia",
-    description: "Curating transformational travel experiences across Malaysia — health & wellness, education, property, eco tourism and group travel.",
+    description: "Curating transformational travel experiences across Malaysia — health & wellness, education, property & lifestyle, nature & adventure, and culture & heritage.",
   },
   twitter: {
     card: "summary_large_image",

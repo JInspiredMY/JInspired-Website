@@ -9,7 +9,7 @@ export default function Home() {
           <div className="hero-content">
             <p className="hero-eyebrow">Malaysia Inbound Travel Curator</p>
             <h1 className="hero-headline">Discover Transformational Experiences in Malaysia</h1>
-            <p className="hero-subheadline">Curated journeys across health and wellness, education, property discovery, and eco-cultural experiences designed for international travellers seeking more than a holiday.</p>
+            <p className="hero-subheadline">Curated journeys across health and wellness, education, property and lifestyle, nature and adventure, and culture and heritage — designed for international travellers seeking more than a holiday.</p>
             <div className="hero-ctas">
               <Link href="/experiences" className="btn-primary">Explore Experiences</Link>
               <a href="https://wa.me/60123700348" className="btn-secondary" target="_blank" rel="noopener noreferrer">Talk to Us on WhatsApp</a>
@@ -21,32 +21,38 @@ export default function Home() {
       <section className="pillars-section">
         <div className="container">
           <div className="section-header">
-            <h2>Four Journeys. One Destination.</h2>
-            <p>Every J. Inspired experience is built around one of four transformational pillars.</p>
+            <h2>Five Journeys. One Destination.</h2>
+            <p>Every J. Inspired experience is built around one of five transformational pillars.</p>
           </div>
           <div className="pillars-grid">
             <Link href="/experiences?pillar=wellness" className="pillar-card">
               <div className="pillar-icon">🌿</div>
               <h3>Heal</h3>
-              <p>Health and Wellness Tourism</p>
+              <p>Health &amp; Wellness Tourism</p>
               <span className="pillar-link">Explore Wellness</span>
             </Link>
             <Link href="/experiences?pillar=education" className="pillar-card">
               <div className="pillar-icon">📚</div>
               <h3>Learn</h3>
-              <p>Education and Experiential Learning</p>
+              <p>Education &amp; Experiential Learning Tourism</p>
               <span className="pillar-link">Explore Education</span>
             </Link>
             <Link href="/experiences?pillar=property" className="pillar-card">
               <div className="pillar-icon">🏡</div>
               <h3>Live</h3>
-              <p>Property and Lifestyle Discovery</p>
+              <p>Property &amp; Lifestyle Tourism</p>
               <span className="pillar-link">Explore Property</span>
             </Link>
-            <Link href="/experiences?pillar=eco" className="pillar-card">
+            <Link href="/experiences?pillar=nature" className="pillar-card">
               <div className="pillar-icon">🌴</div>
-              <h3>Experience</h3>
-              <p>Eco and Cultural Tourism</p>
+              <h3>Explore</h3>
+              <p>Nature &amp; Adventure Tourism</p>
+              <span className="pillar-link">Explore Nature</span>
+            </Link>
+            <Link href="/experiences?pillar=culture" className="pillar-card">
+              <div className="pillar-icon">🏛️</div>
+              <h3>Connect</h3>
+              <p>Culture &amp; Heritage Tourism</p>
               <span className="pillar-link">Explore Culture</span>
             </Link>
           </div>
@@ -77,7 +83,7 @@ export default function Home() {
               <div className="experience-body">
                 <h3>Penang Health Screening Journey</h3>
                 <p className="experience-location">Penang</p>
-                <p className="experience-desc">Comprehensive executive health screening combined with world-class medical facilities and cultural exploration.</p>
+                <p className="experience-desc">Executive health screening arranged with a licensed partner hospital, combined with Georgetown heritage and culinary discovery.</p>
                 <div className="experience-footer">
                   <span className="experience-duration">4 Days / 3 Nights</span>
                   <Link href="/experiences/W002-penang-health-screening" className="experience-cta">Learn More</Link>

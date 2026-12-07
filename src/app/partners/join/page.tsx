@@ -57,7 +57,8 @@ export default function PartnerJoin() {
                     <option value="healthcare">Healthcare and Wellness</option>
                     <option value="education">Education Institution</option>
                     <option value="property">Property and Lifestyle</option>
-                    <option value="eco">Eco and Cultural Tourism</option>
+                    <option value="nature">Nature and Adventure Tourism</option>
+                    <option value="culture">Culture and Heritage Tourism</option>
                     <option value="accommodation">Accommodation</option>
                     <option value="transport">Transport and Logistics</option>
                     <option value="other">Other</option>
@@ -142,7 +143,8 @@ export default function PartnerJoin() {
                   <span className="contact-pillar-link">🏥 Healthcare and Wellness</span>
                   <span className="contact-pillar-link">🎓 Education Institutions</span>
                   <span className="contact-pillar-link">🏠 Property and Lifestyle</span>
-                  <span className="contact-pillar-link">🌿 Eco and Cultural Tourism</span>
+                  <span className="contact-pillar-link">🌿 Nature and Adventure Tourism</span>
+                  <span className="contact-pillar-link">🏛️ Culture and Heritage Tourism</span>
                   <span className="contact-pillar-link">🏨 Accommodation</span>
                   <span className="contact-pillar-link">🚗 Transport and Logistics</span>
                 </div>
